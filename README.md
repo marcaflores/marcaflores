@@ -2,7 +2,7 @@
 
 Full-stack web developer and Computer Science student at the **CUNY College of Staten Island**, graduating Spring 2027. I build complete apps, from the React front end to the API and database behind it.
 
-Currently a **Software Engineer Intern** at the CUNY High Performance Computing Center.
+Currently an **Undergraduate Student Researcher** at the CUNY High Performance Computing Center.
 
 [Portfolio](https://marcfloresdev.netlify.app/) · [LinkedIn](https://linkedin.com/in/marcfloresmendoza) · [Email](mailto:marcanthflores@gmail.com)
 
