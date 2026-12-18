@@ -26,17 +26,9 @@ Pokédex-style app for browsing Pokémon, types and abilities, plus a team build
 
 ### Tech stack
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,cs,html,css,bash&perline=9" alt="Python, JavaScript, TypeScript, C, C++, C#, HTML, CSS, Bash" height="40">
-<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django,flask,vite,postgres,mysql,supabase,git,linux,netlify,vercel&perline=14" alt="React, Next.js, Node.js, Express, Django, Flask, Vite, PostgreSQL, MySQL, Supabase, Git, Linux, Netlify, Vercel" height="40">
+<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,cs,html,css,bash,react,nextjs,nodejs,express,django,flask,vite,postgres,mysql,supabase,git,linux,netlify,vercel&perline=12" alt="Python, JavaScript, TypeScript, C, C++, C#, HTML, CSS, Bash, React, Next.js, Node.js, Express, Django, Flask, Vite, PostgreSQL, MySQL, Supabase, Git, Linux, Netlify, Vercel" width="600">
 
 ### GitHub stats
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=marcaflores&show_icons=true&hide_rank=true&hide=stars,issues&theme=github_dark&hide_border=true&bg_color=00000000">
-  <img alt="GitHub stats" height="160" src="https://github-readme-stats.vercel.app/api?username=marcaflores&show_icons=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=00000000">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=marcaflores&layout=compact&langs_count=6&theme=github_dark&hide_border=true&bg_color=00000000">
-  <img alt="Most used languages" height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcaflores&layout=compact&langs_count=6&hide_border=true&bg_color=00000000">
-</picture>
+<img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=marcaflores&show_icons=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff">
+<img alt="Most used languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcaflores&layout=compact&langs_count=6&hide=plpgsql&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff">
